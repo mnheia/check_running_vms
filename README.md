@@ -1,4 +1,4 @@
-Copyright (c) 2018, mnheia
+Copyright (c) 2018 Mnheia
 
 # check_running_vms
 A Nagios plugin to check the number of running VMs in KVM or XEN environments.
